@@ -25,15 +25,22 @@ Then ask: **"Set up this project with Brush Frame."** (or run the `framework-set
 
 ### Codex
 
-Add Brush Frame's marketplace once:
+In the ChatGPT desktop app, with nothing to type in a terminal:
+
+1. Open **Plugins**, press **Add** and choose **Add a marketplace**. In **Source**, write `Alcagoita/brush-frame`. This is needed once.
+2. Find **Brush Frame setup** in that marketplace and install it.
+3. Quit ChatGPT and open it again.
+
+Then open your project folder in Codex and ask: **"Set up this project with Brush Frame."**
+
+If you use the `codex` command, the first two are:
 
 ```bash
 codex plugin marketplace add Alcagoita/brush-frame
+codex plugin add framework-setup@brush-frame
 ```
 
-Then restart the ChatGPT desktop app, open the **Plugins Directory**, choose **Brush Frame** and install **Brush Frame setup**. Open your project folder in Codex and ask: **"Set up this project with Brush Frame."**
-
-No desktop app? Copy the skill into Codex's skills folder instead:
+An older Codex without plugins? Copy the skill into Codex's skills folder instead:
 
 ```bash
 git clone --depth 1 https://github.com/Alcagoita/brush-frame /tmp/brush-frame \
@@ -110,7 +117,7 @@ The prompt is also copied to your clipboard, in case the chat opens empty.
 
 - **A team:** the helper recommends it, says what it gives you, and asks. On a yes it sets it up with the team's cloud (Cloudflare's free plan, after you log in).
 - **Just you:** the helper asks too. Pigment tells you when a conversation is getting long, so you can carry on in a fresh session without losing anything (**Optimize now**), and shows what each prompt and task costs. The numbers stay on this computer. Either way it's only added on a yes; say no and it's never mentioned again.
-- It runs in Claude Code (the desktop app or a terminal), not in Codex. Brush Frame itself works without it.
+- It works in Claude Code and in Codex, and a project's numbers add up whichever one you use. In Codex you also quit and reopen ChatGPT, then approve Pigment's hooks in **Settings**, under **Hooks**: it counts nothing until you do. Brush Frame itself works without it.
 
 ## Joining a project that's already set up
 
@@ -118,7 +125,7 @@ Someone (often the manager) ran the setup; you're joining as a developer:
 
 1. Clone the repository and open it in Claude Code or Codex with the setup kit installed.
 2. Ask: **"Set up this project with Brush Frame."** It sees the project is already set up and only does what's personal to your computer: the commit hook, your logins, the recommended skills.
-3. If the project uses Pigment with the team's cloud, ask whoever set it up for the **team key** and add it in `/config` under Pigment, with your name.
+3. If the project uses Pigment with the team's cloud, ask whoever set it up for the **team key**. In Claude Code, add it in `/config` under Pigment, with your name. In Codex, copy it and press **Use the key I copied** in Pigment's panel; your name is in its **Settings**.
 
 Then pick a ticket and start the build loop.
 
