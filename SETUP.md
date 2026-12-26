@@ -115,7 +115,7 @@ The prompt is also copied to your clipboard, in case the chat opens empty.
 
 **Pigment** shows, beside the chat, what each prompt, task and session costs, and for a team, the sprint by task, who's working on what now, the time each task takes against its estimate, and worked time logged in Jira at Testing. It keeps only numbers, never prompts or code. More: https://github.com/Alcagoita/pigment
 
-- **A team:** the helper recommends it, says what it gives you, and asks. On a yes it sets it up with the team's cloud (Cloudflare's free plan, after you log in).
+- **A team:** the helper recommends it, says what it gives you, and asks. On a yes it asks where the team's numbers should live: in a folder you already share, such as OneDrive, Google Drive or Dropbox (no server, no account, no key; you choose it in Pigment), or in your own cloud (Cloudflare's free plan, after you log in).
 - **Just you:** the helper asks too. Pigment tells you when a conversation is getting long, so you can carry on in a fresh session without losing anything (**Optimize now**), and shows what each prompt and task costs. The numbers stay on this computer. Either way it's only added on a yes; say no and it's never mentioned again.
 - It works in Claude Code and in Codex, and a project's numbers add up whichever one you use. In Codex you also quit and reopen ChatGPT, then approve Pigment's hooks in **Settings**, under **Hooks**: it counts nothing until you do. Brush Frame itself works without it.
 
@@ -125,7 +125,9 @@ Someone (often the manager) ran the setup; you're joining as a developer:
 
 1. Clone the repository and open it in Claude Code or Codex with the setup kit installed.
 2. Ask: **"Set up this project with Brush Frame."** It sees the project is already set up and only does what's personal to your computer: the commit hook, your logins, the recommended skills.
-3. If the project uses Pigment with the team's cloud, ask whoever set it up for the **team key**. In Claude Code, add it in `/config` under Pigment, with your name. In Codex, copy it and press **Use the key I copied** in Pigment's panel; your name is in its **Settings**.
+3. If the project uses Pigment, what you need depends on where the team keeps its numbers:
+   - **In the team's cloud:** ask whoever set it up for the **team key**. In Claude Code, add it in `/config` under Pigment, with your name. In Codex, copy it and press **Use the key I copied** in Pigment's panel; your name is in its **Settings**.
+   - **In a shared folder:** make sure you can open it on your computer. Pigment asks for it once: press **Choose the folder** and pick it.
 
 Then pick a ticket and start the build loop.
 

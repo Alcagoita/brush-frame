@@ -70,7 +70,7 @@ It never sees a password, token or key, never pays or accepts terms for you, and
 
 [Pigment](https://github.com/Alcagoita/pigment) is a separate tool for Claude Code and Codex that shows, beside the chat, what each prompt, task and session costs. **Optimize now** writes a summary of the work in progress so you can carry on in a fresh session. For a manager, it shows the sprint by task, who is working now, the time worked on each task, and which tasks are close to their estimate. It can log worked time in Jira when a task reaches Testing.
 
-Numbers stay on your computer (a file in the project, kept out of git) or in your own Cloudflare account, which a team needs. Only numbers are stored, never prompts or code. **The helper always asks first: it recommends it for a team, and offers it when it's just you.** Brush Frame itself works without it.
+Numbers stay on your computer (a file in the project, kept out of git), in a folder you already share (such as OneDrive, Google Drive or Dropbox), or in your own Cloudflare account. A team uses one of the last two. Only numbers are stored, never prompts or code. **The helper always asks first: it recommends it for a team, and offers it when it's just you.** Brush Frame itself works without it.
 
 To add it yourself, in Claude Code:
 
